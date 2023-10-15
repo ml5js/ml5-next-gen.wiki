@@ -1,5 +1,3 @@
-# Topics in ITP: Contributing to ml5.js (Research)
-
 Welcome! This page contains a list of ideas and how you can help contribute to the [ml5.js](https://ml5js.org) project as part of ITP's spring 2024 seminar.
 
 ## Studio Description
