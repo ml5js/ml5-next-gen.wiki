@@ -6,7 +6,7 @@ This course is a studio-oriented seminar where students will actively participat
 
 ### Application
 * Application form to come, please contact daniel.shiffman@nyu.edu with questions.
-* [Application Template](https://docs.google.com/document/d/1pZgY0E7fqYgWfAEqhWQlvDw_yUgqyO65_GlQOhdsfUg/edit?usp=sharing)
+* [Project Proposal Template](https://docs.google.com/document/d/1pZgY0E7fqYgWfAEqhWQlvDw_yUgqyO65_GlQOhdsfUg/edit?usp=sharing)
 
 This studio is modeled after the Processing Foundation fellowship program and Google Summer of Code. To get a sense of the kinds of projects from these initiatives, you can read these wrap-up posts.
 
