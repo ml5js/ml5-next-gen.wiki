@@ -8,12 +8,6 @@ This course is a studio-oriented seminar where students will actively participat
 * Application form to come, please contact daniel.shiffman@nyu.edu with questions.
 * [Project Proposal Template](https://docs.google.com/document/d/1pZgY0E7fqYgWfAEqhWQlvDw_yUgqyO65_GlQOhdsfUg/edit?usp=sharing)
 
-This studio is modeled after the Processing Foundation fellowship program and Google Summer of Code. To get a sense of the kinds of projects from these initiatives, you can read these wrap-up posts.
-
-* [Processing Foundation GSOC 2023 wrap-up post](https://medium.com/@ProcessingOrg/google-summer-of-code-2023-wrap-ups-961f73edcd1b)
-* [Previous Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
-* [Processing Foundation 2023 Fellows](https://medium.com/@ProcessingOrg/meet-our-2023-processing-fellows-6433037145bd)
-
 The ml5.js project actively seeks help with the features and initiatives listed, but we also look to applicants to propose ideas we haven't thought of ourselves. For all of our projects, it's incredibly important that things are kept as simple and friendly as possible. ml5.js is not meant to be a comprehensive and technically deep machine learning library for developers. It's for people who are less familiar with code and are new to machine learning. We're far less interested in features to make ml5.js more powerful for advanced users than we are in features that make it easier to handle tasks that are common for a wide range of our audience.
 
 In addition to this list, we track specific bugs and enhancements via github issues:
@@ -21,6 +15,14 @@ In addition to this list, we track specific bugs and enhancements via github iss
 * [ml5.js website issues](https://github.com/ml5js/ml5-website-v02-docsify/issues)
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the ml5.js Discord (?). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
+
+### Processing Fellowships and GSoC
+
+This studio is modeled after the Processing Foundation fellowship program and Google Summer of Code. To get a sense of the kinds of projects from these initiatives, you can read these wrap-up posts.
+
+* [Processing Foundation GSOC 2023 wrap-up post](https://medium.com/@ProcessingOrg/google-summer-of-code-2023-wrap-ups-961f73edcd1b)
+* [Previous Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
+* [Processing Foundation 2023 Fellows](https://medium.com/@ProcessingOrg/meet-our-2023-processing-fellows-6433037145bd)
 
 ## ml5.js Project Ideas
 
