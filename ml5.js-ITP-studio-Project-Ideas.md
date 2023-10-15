@@ -24,3 +24,26 @@ This studio is modeled after the Processing Foundation fellowship program and Go
 * [Processing Foundation GSOC 2023 wrap-up post](https://medium.com/@ProcessingOrg/google-summer-of-code-2023-wrap-ups-961f73edcd1b)
 * [Previous Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
 * [Processing Foundation 2023 Fellows](https://medium.com/@ProcessingOrg/meet-our-2023-processing-fellows-6433037145bd)
+
+## ml5.js Project Ideas
+
+### Website
+
+### Community and Education
+* develop and teach workshops
+* write and produce educational resources
+
+### Machine Learning Models Implementation
+* `ml5.imageClassifier()`
+* `ml5.featureExtractor()`
+* `ml5.objectDetection()`
+* `ml5.soundClassifier()`
+
+### Research and Development
+* Language Models and Embeddings
+* [onnx.js](https://github.com/microsoft/onnxjs) back-end alternative to tensorflow.js
+
+### DevOps/Library Maintenance
+* unit tests
+* documentation materials for new contributors
+
