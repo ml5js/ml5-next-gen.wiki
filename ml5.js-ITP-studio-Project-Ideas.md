@@ -1,8 +1,8 @@
 # Topics in ITP: Contributing to ml5.js (Research)
 
-Welcome! This page contains a list of ideas and how you can help contribute to the [ml5.js](https://ml5js.org) project as part of ITP's spring 2024 seminar "Topics in ITP: Contributing to ml5.js (Research)"
+Welcome! This page contains a list of ideas and how you can help contribute to the [ml5.js](https://ml5js.org) project as part of ITP's spring 2024 seminar.
 
-## Description
+## Studio Description
 
 This course is a studio-oriented seminar where students will actively participate in the evolution of the ml5.js open source project. Registration for this course will be conducted via an application process and is limited to 8 students. The structure of this course is inspired by initiatives such as the Processing Foundation Fellowship and Google Summer of Code. Students interested in enrolling are required to submit a detailed project proposal for the semester (instructions and application process to come). We invite proposals that encompass all facets of the ml5.js project, including but not limited to community management, documentation enhancement, website development, pedagogical research, development operations (DevOps), and expansion of machine learning models.
 
@@ -17,7 +17,7 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the ml5.js Discord (?). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
-## Examples of Processing Foundation Fellowship and GSoC Reports
+### Examples of Processing Foundation Fellowship and GSoC Reports
 
 This studio is modeled after the Processing Foundation fellowship program and Google Summer of Code. To get a sense of the kinds of projects from these initiatives, you can read these wrap-up posts.
 
