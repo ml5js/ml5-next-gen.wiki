@@ -84,7 +84,8 @@ While the goal of ml5.js "next generation" is to be smaller, more lightweight an
 
 This section involves exploring new technologies, models, and techniques that could enhance ml5.js's capabilities. Keep in mind the goal of keeping ml5.js small in scope, easy to maintain, and prioritizing beginner audiences. ml5.js also has a goal of all models running "on device" meaning in the browser itself and not making use of commercial cloud-based services and APIs.
 
-* **Language Models**: Investigate the integration of language models into ml5.js. What can we do with "toy" language models running the browser. Some explorations might involve [transformers.js](https://huggingface.co/docs/transformers.js/index).
+* **Generative Image Models**: Investigate the feasability of integrating "toy" diffusion (or the kinds of generative models) into ml5.js? Consider the ml5.js Code of Conduct and License as it relates to the data behind the training of these models and their applications.
+* **Language Models**: Investigate the integration of language models into ml5.js. What can we do with "toy" language models running the browser. Some explorations might involve [transformers.js](https://huggingface.co/docs/transformers.js/index). Consider the ml5.js Code of Conduct and License as it relates to the data behind the training of these models and their applications.
 * **Embeddings**: Related to language models and `ml5.featureExtractor()`, what other browser-compatible models generate embeddings for text and other media? Examples and applications could be clustering, text classification, 
 * **Sequential Data**: Prior versions of ml5.js supported LSTMs and other RNNs (like `SketchRNN`). What might be worth including in ml5.js to demonstarte how to work with sequential data such as time-series data, mouse movements, and more?
 * **Explore [onnx.js](https://github.com/microsoft/onnxjs)** as possible alternative backend for ml5.js.
