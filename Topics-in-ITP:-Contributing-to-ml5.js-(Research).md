@@ -44,6 +44,7 @@ Community and education involve creating resources, materials, and spaces that f
 
 * **Develop and Teach Workshops**: Propose and develop materials for audiences and communities that are new to machine learning and ml5.js.
 * **Educational Resources**: Propose new accessible and inclusive learning materials that cater to different learning styles and levels.
+* **Organize and Support online communities**: What online spaces do people discuss ml5.js and get help and support? Discord? Social Media? How can the community be supported and engaged through existing and new spaces?
 
 ### License and Code of Conduct
 
