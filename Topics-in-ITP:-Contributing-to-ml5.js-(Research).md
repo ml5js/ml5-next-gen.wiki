@@ -34,10 +34,16 @@ This studio is modeled after the Processing Foundation fellowship program and Go
 * **Educational Resources**: Propose new accessible and inclusive learning materials that cater to different learning styles and levels.
 
 ### Machine Learning Models Implementation
+
+The following models/functions are currently available in 0.12.2 but are not yet ported to this new "next generation" library. Looking for proposals for re-implementing and reviving them!
+
 * `ml5.imageClassifier()`
 * `ml5.featureExtractor()`
 * `ml5.objectDetection()`
 * `ml5.soundClassifier()`
+
+While the goal of ml5.js "next generation" is to be smaller, more lightweight and focused on beginners, we are also interested in new models that demonstrate core ML capabilities and are well suited for applications in creative arts and media.
+
 
 ### Research and Development
 * **Language Models and Embeddings**: Investigate the integration of language models into ml5.js.
