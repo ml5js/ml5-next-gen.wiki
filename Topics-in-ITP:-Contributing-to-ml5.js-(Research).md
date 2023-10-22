@@ -1,4 +1,4 @@
-Welcome! This page contains a list of ideas and how you can help contribute to the [ml5.js](https://ml5js.org) project as part of ITP's spring 2024 seminar (2 credits).
+Welcome! This page contains a list of ideas and how you can help contribute to the [ml5.js](https://ml5js.org) project as part of ITP's spring 2024 seminar (2 credits). If you are a beginner and keen to dive into the world of machine learning and open source, you're in the right place!
 
 ## Description
 
@@ -36,14 +36,18 @@ ml5.js is a friendly, high-level interface to machine learning algorithms and mo
 
 ### Website
 
-The website is a critical part of ml5.js. Proposals for improving the ml5.js website's design, accessibility, and content, are welcome and encouraged. Keep in mind the goals of it being a friendly resource for those new to machine learning.
+The website is a critical part of ml5.js. Proposals for improving the ml5.js website's design, accessibility, and content, are welcome and encouraged. Keep in mind the goals of it being a friendly resource for those new to machine learning. Design and features should focus on making the initial learning journey smooth, welcoming, and less daunting for the community.
 
 ### Community and Education
 
-Community and education involve creating resources, materials, and spaces that foster a supportive and collaborative learning environment. This can include workshops, tutorials, or other educational content that helps demystify machine learning concepts and how to use ml5.js effectively.
+Community and education involve creating resources, materials, and spaces that foster a supportive and collaborative learning environment. This can include workshops, tutorials, or other educational content that helps demystify machine learning concepts and how to use ml5.js effectively. The aim is to cultivate a thriving ecosystem where learning and collaboration flourish. Think about ways to nurture the community, foster engagement, and communicate complex concepts to diverse audiences.
 
 * **Develop and Teach Workshops**: Propose and develop materials for audiences and communities that are new to machine learning and ml5.js.
 * **Educational Resources**: Propose new accessible and inclusive learning materials that cater to different learning styles and levels.
+
+### License and Code of Conduct
+
+In 2021, ml5.js released a [Code of Conduct](https://github.com/ml5js/Code-of-Conduct) and accompanying [software license](https://github.com/ml5js/Code-of-Conduct/blob/main/LICENSE.md). More details can be found in [_A New Code of Conduct and License for ml5.js_](https://medium.com/ml5js/a-new-code-of-conduct-and-license-for-ml5-js-6b0e4c109b76). Proposals for evaluating the Code of Conduct and organizing, facilitating a process for updating and expanding it are welcome. This work should build off of the summer 2023 [Open Call for Feedback on ml5.js](https://ml5js.medium.com/ml5-js-call-for-feedback-b2646f82a136).
 
 ### Machine Learning Models Implementation
 
