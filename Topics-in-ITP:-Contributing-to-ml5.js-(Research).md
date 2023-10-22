@@ -44,10 +44,15 @@ The following models/functions are currently available in 0.12.2 but are not yet
 
 While the goal of ml5.js "next generation" is to be smaller, more lightweight and focused on beginners, we are also interested in new models that demonstrate core ML capabilities and are well suited for applications in creative arts and media.
 
+* **image segmentation**: ml5.js currently has the image segmentation model `BodyPix`, but what other kinds of segmentation models might we consider? [Here's an example of a [Segment Anything](https://huggingface.co/spaces/radames/candle-segment-anything-wasm) model that runs in the browser.
+* **object detection**: ml5.js currently supports the `coco-ssd` and `yolo` models for object detection. What newer models are available and how might one train a custom object detection model (transfer learning a la Teachable Machine?) for use in ml5.js/
 
 ### Research and Development
-* **Language Models and Embeddings**: Investigate the integration of language models into ml5.js.
+* **Language Models**: Investigate the integration of language models into ml5.js. What can we do with "toy" language models running the browser. Some explorations might involve [transformers.js](https://huggingface.co/docs/transformers.js/index).
+* **Embeddings**: Related to language models and `ml5.featureExtractor()`, what other browser-compatible models generate embeddings for text and other media? Examples and applications could be clustering, text classification, 
+* **Sequential Data**: Prior versions of ml5.js supported LSTMs and other RNNs (like `SketchRNN`). What might be worth including in ml5.js to demonstarte how to work with sequential data such as time-series data, mouse movements, and more?
 * **Explore [onnx.js](https://github.com/microsoft/onnxjs)** as possible alternative backend for ml5.js.
+* **Explore [candle](https://github.com/huggingface/candle)** (plus WASM?) as possible alternative backend for ml5.js.
 
 ### DevOps/Library Maintenance
 * **Unit Tests**: Develop unit tests for new and existing features.
