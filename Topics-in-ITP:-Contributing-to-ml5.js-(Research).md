@@ -17,6 +17,9 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the ml5.js Discord (?). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
+### 🌈 Beginners to Coding and Open Source are Welcome Here! 💫
+If your only experience with coding is ICM or Creative Computing at ITP and IMA, please apply! Your contributions are valued and important. ml5.js is not a product, it's a tool for a community of learners. It's a safe and friendly space for you to learn how to write code for a library, make mistakes, and get support from your peers.
+
 ### Processing Fellowships and GSoC
 
 This studio is modeled after the Processing Foundation fellowship program and Google Summer of Code. To get a sense of the kinds of projects from these initiatives, you can read these wrap-up posts.
@@ -25,11 +28,20 @@ This studio is modeled after the Processing Foundation fellowship program and Go
 * [Previous Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
 * [Processing Foundation 2023 Fellows](https://medium.com/@ProcessingOrg/meet-our-2023-processing-fellows-6433037145bd)
 
+## What is ml5.js?
+
+ml5.js is a friendly, high-level interface to machine learning algorithms and models, aimed to make machine learning approachable for a broad audience of artists, creative coders, and students. The goal of the library is not to be comprhensive machine learning tool with low-level capabilities. Rather, the core audience is for beginners to coding and complete newcomers to the applications of machine learning in creative coding. The library's materials and examples should follow the spirit and mission of p5.js, prioritizing beginners and access.
+
 ## ml5.js Project Ideas
 
 ### Website
 
+The website is a critical part of ml5.js. Proposals for improving the ml5.js website's design, accessibility, and content, are welcome and encouraged. Keep in mind the goals of it being a friendly resource for those new to machine learning.
+
 ### Community and Education
+
+Community and education involve creating resources, materials, and spaces that foster a supportive and collaborative learning environment. This can include workshops, tutorials, or other educational content that helps demystify machine learning concepts and how to use ml5.js effectively.
+
 * **Develop and Teach Workshops**: Propose and develop materials for audiences and communities that are new to machine learning and ml5.js.
 * **Educational Resources**: Propose new accessible and inclusive learning materials that cater to different learning styles and levels.
 
@@ -37,17 +49,36 @@ This studio is modeled after the Processing Foundation fellowship program and Go
 
 The following models/functions are currently available in 0.12.2 but are not yet ported to this new "next generation" library. Looking for proposals for re-implementing and reviving them!
 
-* `ml5.imageClassifier()`
-* `ml5.featureExtractor()`
-* `ml5.objectDetection()`
-* `ml5.soundClassifier()`
+1. **`ml5.imageClassifier()`**
+   - **What it does**: This function recognizes and labels images.
+   - **Details**: It's like teaching the computer to tell whether a picture is of a cat, a dog, or something else. It primarily uses a model called `MobileNet`, and you can also use models created with Teachable Machine, a tool that lets you make your models without deep coding knowledge.
+
+2. **`ml5.featureExtractor()`**
+   - **What it does**: This function turns images into a list of numbers, making them understandable to computers in a specific way.
+   - **Details**: Imagine converting a picture into a special code that a computer uses to identify and learn various things from the picture. This code can help in creating custom models, grouping similar images, and more.
+
+3. **`ml5.objectDetection()`**
+   - **What it does**: It finds and labels objects within images.
+   - **Details**: Imagine a program that can look at a photo and point out objects like "cat here", "car there", by drawing boxes around them and naming them. This is what object detection does!
+
+4. **`ml5.soundClassifier()`**
+   - **What it does**: Identifies and labels sounds.
+   - **Details**: Much like image classification, but for sounds. It could tell you if a sound is applause, a voice, or a musical instrument. It also works well with models made using Teachable Machine, allowing for customized sound recognition.
+
+5. **`ml5.KNNClassifier()`**
+   - **What it does**: Helps in classifying or categorizing data.
+   - **Details**: Think of it as a voting system. When new data comes in, it looks at the closest known data points and lets them 'vote' to decide how to categorize the new data. It’s often used together with the `ml5.featureExtractor()` to classify images, sounds, and other data.
 
 While the goal of ml5.js "next generation" is to be smaller, more lightweight and focused on beginners, we are also interested in new models that demonstrate core ML capabilities and are well suited for applications in creative arts and media.
 
-* **image segmentation**: ml5.js currently has the image segmentation model `BodyPix`, but what other kinds of segmentation models might we consider? [Here's an example of a [Segment Anything](https://huggingface.co/spaces/radames/candle-segment-anything-wasm) model that runs in the browser.
-* **object detection**: ml5.js currently supports the `coco-ssd` and `yolo` models for object detection. What newer models are available and how might one train a custom object detection model (transfer learning a la Teachable Machine?) for use in ml5.js/
+* **Image Segmentation**: ml5.js currently has the image segmentation model `BodyPix`, but what other kinds of segmentation models might we consider? [Here's an example of a [Segment Anything](https://huggingface.co/spaces/radames/candle-segment-anything-wasm) model that runs in the browser.
+* **Object Detection**: ml5.js supports the `coco-ssd` and `yolo` models for object detection (see above listing for step 1 of re-implementing object detection in ml5 "next gen"). What newer models are available and how might one train a custom object detection model (transfer learning a la Teachable Machine?) for use in ml5.js/
+* **Clustering**: ml5.js currently supports KNN classification (see above listing for step 1 of re-implementing object detection in ml5 "next gen"). What would it mean for ml5.js to have more general purpose functionality (KNN or otherwise) for finding relationships between data. This relates to the "research and development" question below around embeddings.
 
 ### Research and Development
+
+This section involves exploring new technologies, models, and techniques that could enhance ml5.js's capabilities. Keep in mind the goal of keeping ml5.js small in scope, easy to maintain, and prioritizing beginner audiences. ml5.js also has a goal of all models running "on device" meaning in the browser itself and not making use of commercial cloud-based services and APIs.
+
 * **Language Models**: Investigate the integration of language models into ml5.js. What can we do with "toy" language models running the browser. Some explorations might involve [transformers.js](https://huggingface.co/docs/transformers.js/index).
 * **Embeddings**: Related to language models and `ml5.featureExtractor()`, what other browser-compatible models generate embeddings for text and other media? Examples and applications could be clustering, text classification, 
 * **Sequential Data**: Prior versions of ml5.js supported LSTMs and other RNNs (like `SketchRNN`). What might be worth including in ml5.js to demonstarte how to work with sequential data such as time-series data, mouse movements, and more?
