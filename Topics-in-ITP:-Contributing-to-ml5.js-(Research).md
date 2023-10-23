@@ -30,13 +30,59 @@ This studio is modeled after the Processing Foundation fellowship program and Go
 
 ## What is ml5.js?
 
-ml5.js is a friendly, high-level interface to machine learning algorithms and models, aimed to make machine learning approachable for a broad audience of artists, creative coders, and students. The goal of the library is not to be comprhensive machine learning tool with low-level capabilities. Rather, the core audience is for beginners to coding and complete newcomers to the applications of machine learning in creative coding. The library's materials and examples should follow the spirit and mission of p5.js, prioritizing beginners and access.
+ml5.js is a friendly, high-level interface to machine learning algorithms and models, aimed to make machine learning approachable for a broad audience of artists, creative coders, and students. The goal of the library is not to be comprehensive machine learning tool with low-level capabilities. Rather, the core audience is for beginners to coding and complete newcomers to the applications of machine learning in creative coding. The library's materials and examples should follow the spirit and mission of p5.js, prioritizing beginners and access.
 
 ## ml5.js Project Ideas
 
 ### Website
 
 The website is a critical part of ml5.js. Proposals for improving the ml5.js website's design, accessibility, and content, are welcome and encouraged. Keep in mind the goals of it being a friendly resource for those new to machine learning. Design and features should focus on making the initial learning journey smooth, welcoming, and less daunting for the community.
+
+> #### Incorporate User-Friendly and Intuitive Graphic Design
+
+We are currently redesigning the ml5.js website! There is an existing team dedicated to redesigning the website, but we are also open to additional contributions! If you want to propose ideas around making the interface and design friendly and intuitive, your involvement is welcome! Reach out to Moon for more details.
+
+> #### Develop Additional Content
+
+Have you found any content on the website that you consider confusing and could be improved or conveyed more effectively? Are there any topics or content missing on the website that you believe should be included? If so, we encourage you to share your ideas and suggestions!
+ 
+Your new implementations can:
+* simplify the learning curve for ml5.js;
+* describe concepts and functionality in detail;
+* specify instructions step by step;
+* provide more engaging learning materials for users, and;
+* address essential machine learning topics such as AI Ethics, AI Bias, and Data Security!
+
+> #### Expand the ml5 Website for Community
+
+We are excited to grow the ml5.js community by developing our website more participatory, interactive and engaging. The main pages of our website are built with [Gatsby](https://www.gatsbyjs.com/), using React components. (FYI, the model references pages are built with [Docsify](https://docsify.js.org/)). If you have suggestions to create any engaging content and structure the pages with reusable React components, we would love to hear the ideas!
+
+Please share your creative concepts to enhance our main pages and propose a structure with reusable React components to simplify updates and maintenance. Here are some examples.
+* [Processing Tutorials](https://www.processing.org/tutorials)
+* [Processing Examples](https://www.processing.org/examples/)
+
+> #### Create Learning Materials for the ml5.js Community
+
+If you've ever thought while using ml5.js, "I wish they could elaborate more on this," we invite you to help us and other learners by creating the learning materials!
+
+As mentioned, the ml5.js project prioritizes the learning community. On the new ml5.js website, you will find a section labeled "Learning," which includes a new tab called the "Community Tutorial Library (tentative)." The tab will collect and showcase learning materials contributed by our ml5.js users.
+
+Your contributions can be a tutorial, documentation and/or project in various formats, such as videos, markdown, interactive websites, paper, podcast, game, etc., focusing on the followings:
+* ML terminologies or concepts in ml5.js that could be confusing for beginners
+* How to use specific ml5.js models/functionalities that are beginner-friendly and informative.
+* How to use ml5.js to build a specific type of creative media applications that demonstrate interaction possibilities. (i.e., how to use your nose to make a painting using ml5.js)
+
+> #### Maintain ml5.js Glossary
+
+We've recently implemented the "ml5.js Glossary" as a new tab for beginners to learn potentially confusing ml5 terminologies.
+
+You can contribute by updating the glossary, following the steps below:
+* Go through the ml5.js websites, library, and examples.
+* Identify and collect terms that should be included in the glossary.
+* Research and draft definitions for the terms
+* You can write the definitions yourself, or include quotes from other sources.
+* Your explanation can be enhanced using images, interactive modules, animations, etc.
+* Add the defined terms to the glossary!
 
 ### Community and Education
 
