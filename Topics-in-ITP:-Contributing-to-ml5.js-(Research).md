@@ -40,7 +40,7 @@ The website is a critical part of ml5.js. Proposals for improving the ml5.js web
 
 > #### Incorporate User-Friendly and Intuitive Graphic Design
 
-We are currently redesigning the ml5.js website! There is an existing team dedicated to redesigning the website, but we are also open to additional contributions! If you want to propose ideas around making the interface and design friendly and intuitive, your involvement is welcome! Reach out to Moon for more details.
+We are currently redesigning the ml5.js website! There is an existing team dedicated to redesigning the website, but we are also open to additional contributions! If you want to propose ideas around making the interface and design friendly and intuitive, your involvement is welcome! Reach out to [Moon](mailto:jh.moon@nyu.edu) for more details.
 
 > #### Develop Additional Content
 
